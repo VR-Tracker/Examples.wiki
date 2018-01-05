@@ -10,13 +10,13 @@ The parent, the **VR** **Tracker Player** prefab itself contains the Player Netw
 
 The **Network Transform** is necessary for the **Network Transform Child** .
 
-The **Network Transform Child ** allows to Network child object movements. In our case we usually want to network the childrens of **VR Tracker Player** , which are often Tag (player headset or player controller). The **Target** are set to both children as you can see in the screenshot below :
+The **Network Transform Child** allows to Network child object movements. In our case we usually want to network the childrens of **VR Tracker Player** , which are often Tag (player headset or player controller). The **Target** are set to both children as you can see in the screenshot below :
 
 ![](https://static.notion-static.com/69dfb045-7385-4180-bf66-2ac2fcd6da59/Capture_decran_2018-01-04_a_22.40.57.png)
 
- **VR Tracker Pickup ** script can seem to be not at a good place here as it is simply used to grab, drag and drop objects using the Wand (a Tag with a button). But we have to set it here because is has Networked functions and Unity requires those functions to be where the **Network Idendity** script is. 
+ **VR Tracker Pickup** script can seem to be not at a good place here as it is simply used to grab, drag and drop objects using the Wand (a Tag with a button). But we have to set it here because is has Networked functions and Unity requires those functions to be where the **Network Idendity** script is. 
 
-The **Tag Pickup** is the Gameobject containing the **VR Tracker Tag ** script used for the Wand (here **VR Tracker Wand** )
+The **Tag Pickup** is the Gameobject containing the **VR Tracker Tag** script used for the Wand (here **VR Tracker Wand** )
 
 The **Collision Detector** is the Gameobject containing the **Collider** that will detect collision with the object to move. In a later version we could use a raycast. In this case it's the **Input** object in **VR Tracker Wand** . That object needs to have the script **Collision Detector.** 
 
@@ -38,7 +38,7 @@ VR Tracker Headset represents the user VR headset, it has a camera as children, 
 
 ![](https://static.notion-static.com/ffb8427d-e1f9-4d56-b782-e955973425ac/Capture_decran_2018-01-04_a_22.50.20.png)
 
-VR Tracker Wand contains simply a **VR Tracker Tag ** script, with the Orientation Enabled.
+VR Tracker Wand contains simply a **VR Tracker Tag** script, with the Orientation Enabled.
 
 ![](https://static.notion-static.com/d5be4729-cc11-424f-b242-3e9089a03efb/Capture_decran_2018-01-04_a_22.50.46.png)
 
